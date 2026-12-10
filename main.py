@@ -1,7 +1,7 @@
 # Vltava (Bedřich Smetana) pro MakeCode micro:bit
 # Vlož do záložky JavaScript
 # Tóny v Hz
-# Hlavní téma Vltavy v e moll
+# Hlavní téma Vltavy v e moll   ## tempo radek 40
 # E Fis G A H H | C C | H | A A | G | Fis Fis | E
 moll = [330,
     370,
@@ -37,7 +37,7 @@ dur = [330,
 # Délky not v osminách (takt 6/8, proto to tak houpe)
 delky = [2, 1, 2, 1, 3, 3, 3, 3, 6, 3, 3, 6, 3, 3, 6]
 # Délka jedné osminy v milisekundách
-DOBA = 230
+DOBA = 130  #230 ##############################################
 hraje = False
 def pramen(krok: number):
     basic.clear_screen()
@@ -75,14 +75,14 @@ def prehraj():
     if hraje:
         return
     hraje = True
-    basic.show_string("VLTAVA", 90)
+    basic.show_string("V", 90)
     for k in range(15):
         pramen(k)
         basic.pause(120)
     zahraj(moll, False)
     zahraj(moll, False)
     zahraj(dur, True)
-    basic.show_string("PRAHA", 90)
+    basic.show_string("P", 90)
     basic.show_icon(IconNames.HEART)
     basic.pause(1500)
     basic.clear_screen()
