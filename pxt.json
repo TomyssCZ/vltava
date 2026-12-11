@@ -1,5 +1,5 @@
 {
-    "name": "Vltava",
+    "name": "SnakeGame",
     "description": "",
     "dependencies": {
         "core": "*",
@@ -16,11 +16,11 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "9.0.12",
+        "target": "9.0.13",
         "targetId": "microbit"
     },
     "supportedTargets": [
         "microbit"
     ],
-    "preferredEditor": "pyprj"
+    "preferredEditor": "tsprj"
 }
